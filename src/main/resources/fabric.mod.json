@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "autobrewer",
+  "version": "${version}",
+  "name": "AutoBrewer",
+  "description": "Avtomatik Strength (8:00) potion pishiruvchi Fabric client mod (Water Bottle -> Nether Wart -> Blaze Powder -> Redstone).",
+  "authors": [
+    "ItzBroxxz_"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.itzbroxxz.autobrewer.AutoBrewerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
